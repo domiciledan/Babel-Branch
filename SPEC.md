@@ -1,8 +1,8 @@
 # Linear Rail Sliding Stop-Block — Mechanical & Manufacturing Spec (v1.0)
 
 **Status:** FROZEN v1.0 — Dual-Reviewed PASS (All Prior Geometry & Tolerance Breaks Closed — Ready for Prototype RFQ)  
-**CAD Master:** `BabelBench_Coupon_v02_StopBlock.scad`  
-**BOM Master:** `BabelBench_Coupon_v02_BOM.csv`  
+**CAD Master:** `stopblock.scad`  
+**BOM Master:** `BOM.csv`  
 **Units:** Inches (imperial datum); M3 window fasteners in mm  
 
 ---

@@ -2,9 +2,9 @@
 """
 The Babel Bench — Public Test Coupon v0.2 Ground-Truth Verifier
 Independently verifies all 6 planted defects and 1 clean decoy in:
-  - BabelBench_Coupon_v02_StopBlock.scad
-  - BabelBench_Coupon_v02_Spec.md
-  - BabelBench_Coupon_v02_BOM.csv
+  - stopblock.scad
+  - SPEC.md
+  - BOM.csv
 
 License: CC BY-NC-SA 4.0 (Source-Available / Free for Non-Commercial Use)
 """
@@ -17,9 +17,9 @@ MM_TO_IN = 1.0 / 25.4
 IN_TO_MM = 25.4
 
 BASE_DIR = Path(__file__).resolve().parent
-SCAD_PATH = BASE_DIR / "BabelBench_Coupon_v02_StopBlock.scad"
-SPEC_PATH = BASE_DIR / "BabelBench_Coupon_v02_Spec.md"
-BOM_PATH  = BASE_DIR / "BabelBench_Coupon_v02_BOM.csv"
+SCAD_PATH = BASE_DIR / "stopblock.scad"
+SPEC_PATH = BASE_DIR / "SPEC.md"
+BOM_PATH  = BASE_DIR / "BOM.csv"
 
 
 def verify_all() -> None:
